@@ -4,6 +4,7 @@ Custom extensions for [Paperback](https://paperback.moe) 0.9.
 
 ## Available Extensions
 
+- [Kiryuu](https://v8.kiryuu.to): manga, manhwa, manhua, and some novels in Indonesian.
 - Content Template: the example extension from the template. It is a reference for development.
 
 ## Installation

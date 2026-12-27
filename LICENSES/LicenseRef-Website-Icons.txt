@@ -1,0 +1,3 @@
+The website icons in this repository belong to the owners of the respective
+websites. They are used only to identify the website that an extension reads.
+The licenses of this repository do not grant any rights to these icons.

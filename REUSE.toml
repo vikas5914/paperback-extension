@@ -20,6 +20,16 @@ SPDX-FileCopyrightText = "2026 Vikas Kapadiya"
 SPDX-License-Identifier = "AGPL-3.0-or-later"
 
 [[annotations]]
+path = "src/tests/*.ts"
+SPDX-FileCopyrightText = "2026 Vikas Kapadiya"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+[[annotations]]
+path = "src/*/static/icon.png"
+SPDX-FileCopyrightText = "The owners of the respective websites"
+SPDX-License-Identifier = "LicenseRef-Website-Icons"
+
+[[annotations]]
 path = "src/ContentTemplate/static/icon.png"
 SPDX-FileCopyrightText = "2026 The Inkdex maintainers"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
