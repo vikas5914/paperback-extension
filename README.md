@@ -9,10 +9,10 @@ Custom extensions for [Paperback](https://paperback.moe) 0.9.
 
 ## Installation
 
-Add this repository URL in the extension settings of Paperback:
+Open [paperback.kapadiya.net](https://paperback.kapadiya.net) on your device, or add this repository URL in the extension settings of Paperback:
 
 ```
-https://vikas5914.github.io/paperback-extension/0.9/stable
+https://paperback.kapadiya.net/0.9/stable
 ```
 
 ## Development
