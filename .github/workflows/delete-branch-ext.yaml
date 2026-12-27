@@ -1,0 +1,64 @@
+# SPDX-FileCopyrightText: 2026 The Inkdex maintainers
+#
+# SPDX-License-Identifier: CC0-1.0
+
+name: Delete Branch Extensions
+
+on:
+  delete:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    name: Check Branch Pattern
+    runs-on: ubuntu-latest
+    permissions: {}
+    outputs:
+      match: ${{ steps.check.outputs.match }}
+    steps:
+      - name: Check Branch Pattern
+        id: check
+        env:
+          DELETED_REF: ${{ github.event.ref }}
+          REF_TYPE: ${{ github.event.ref_type }}
+        run: |
+          if [[ "$REF_TYPE" == "branch" && "$DELETED_REF" =~ ^[0-9]+\.[0-9]+/.+ ]]; then
+            echo "match=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Skip"
+          fi
+
+  delete-branch-ext:
+    name: Delete Branch Extensions
+    needs: check
+    if: needs.check.outputs.match == 'true'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: gh-pages
+      cancel-in-progress: false
+      queue: max
+    steps:
+      - name: Checkout Branch
+        uses: actions/checkout@v6
+        with:
+          ref: "gh-pages"
+      - name: Git Configuration
+        run: |
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git config --global user.name "github-actions[bot]"
+      - name: Delete Branch Extensions
+        env:
+          DELETED_REF: ${{ github.event.ref }}
+        run: rm -rf "./$DELETED_REF"
+      - name: Commit and Push
+        run: |
+          git add --all
+          if git diff --cached --quiet; then
+            echo "Nothing to delete"
+            exit 0
+          fi
+          git commit -m "Delete branch extensions"
+          git pull --rebase
+          git push origin gh-pages
