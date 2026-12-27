@@ -32,4 +32,3 @@ lists where this project differs from the Inkdex workflow.
 - The default tests do not cover Discover sections or settings forms. Check those in the app, or say that they are not checked.
 - A push to `0.9/stable` publishes the extensions. Do not push there with failing conformance checks or tests.
 - Keep the copyright and license headers on code that you copy from another repository, and check that its license is compatible with AGPL-3.0-or-later.
-- Do not open pull requests, issues, or comments in `inkdex` repositories. Their AI policy requires a human to do that.
