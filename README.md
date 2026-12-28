@@ -6,7 +6,6 @@ Custom extensions for [Paperback](https://paperback.moe) 0.9.
 
 - [Kiryuu](https://v8.kiryuu.to): manga, manhwa, manhua, and some novels in Indonesian.
 - [WTR-LAB](https://wtr-lab.com): AI-translated web novels in English. Guests can read the first 10 chapters of a novel. For the other chapters, sign in with a free account in the extension settings.
-- Content Template: the example extension from the template. It is a reference for development.
 
 ## Installation
 

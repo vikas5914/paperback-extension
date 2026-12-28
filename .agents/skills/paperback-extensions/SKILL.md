@@ -16,7 +16,7 @@ This copy of the skill lives in a personal extension repository, not in an inkde
 - **Target repo:** always this one. Do not look for a `general-extensions` checkout. Use `inkdex/general-extensions` and `inkdex/madara-extensions` only as read-only references.
 - **Theme sites:** build them here too. Use the engine in `src/<engine>/` if one exists. If not, write a self-contained source, or bring in a shared engine when a second site needs it. `references/madara.md` describes the inkdex Madara base, which is not in this repository.
 - **Versioning:** each source has a literal `version` in `pbconfig.ts`. `BASE_VERSION` and `customVersion` do not apply unless an engine here adds them.
-- **License headers:** `AGPL-3.0-or-later` with your copyright line on new files, in the `//` style of `src/ContentTemplate/`. Keep the original header on copied code.
+- **License headers:** `AGPL-3.0-or-later` with your copyright line on new files, in the `//` style of `src/Kiryuu/`. Keep the original header on copied code.
 - **Browser:** use the browser tool that the user's instructions name. Use `agent-browser` only when they name none.
 - **Commits and PRs:** the inkdex registry, maintainer approval, and `Assisted-by` rules do not apply. Follow `AGENTS.md`.
 

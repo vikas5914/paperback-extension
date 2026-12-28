@@ -14,7 +14,6 @@ lists where this project differs from the Inkdex workflow.
 - `src/<SourceName>/`: one extension. The directory name is the extension ID, so do not rename it after release.
 - `src/<engine>/` (lowercase): a base class that two or more extensions share. It has no `pbconfig.ts`.
 - `src/tests/<SourceName>.ts`: generated tests. `src/tests/suite.ts` is the shared harness from the template.
-- `src/ContentTemplate/`: the example from the template. Use it for the API, not for style.
 
 ## Commands
 
