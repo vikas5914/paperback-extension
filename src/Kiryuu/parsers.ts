@@ -171,7 +171,12 @@ export function parseChapterDetails(
   const content = $("section[data-image-data]");
 
   if (content.is("[data-novel-content]")) {
-    return { id: chapterId, mangaId, type: "html", html: content.html() ?? "" };
+    // The reader parses the chapter as XHTML, so <br> and empty attributes need the XML form
+    const xml = { xmlMode: false, selfClosingTags: true, emptyAttrs: true };
+    const body = cheerio.load(content.html() ?? "", { xml }, false).html();
+    const html = `<html xmlns="http://www.w3.org/1999/xhtml"><head></head><body>${body}</body></html>`;
+
+    return { id: chapterId, mangaId, type: "html", html };
   }
 
   const pages = content

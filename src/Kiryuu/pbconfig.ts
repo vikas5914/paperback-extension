@@ -12,7 +12,7 @@ import { ContentRating, SourceIntents, type ExtensionInfo } from "@paperback/typ
 export default {
   name: "Kiryuu",
   description: "Baca manga, manhwa, dan manhua bahasa Indonesia dari Kiryuu.",
-  version: "1.0.0-alpha.1",
+  version: "1.0.0-alpha.2",
   icon: "icon.png",
   language: "id",
   contentRating: ContentRating.MATURE,
