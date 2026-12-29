@@ -1,0 +1,29 @@
+// SPDX-FileCopyrightText: 2026 Vikas Kapadiya
+//
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
+import { ContentFormatBadge, ContentSourceBadge } from "@inkdex/extension-badges";
+import { ContentRating, SourceIntents, type ExtensionInfo } from "@paperback/types";
+
+export default {
+  name: "IMHentai",
+  description: "Read adult manga, doujinshi, and comics from IMHentai.",
+  version: "1.0.0-alpha.1",
+  icon: "icon.png",
+  language: "multi",
+  contentRating: ContentRating.ADULT,
+  capabilities: [
+    SourceIntents.DISCOVER_SECTION_PROVIDING,
+    SourceIntents.SEARCH_RESULT_PROVIDING,
+    SourceIntents.CHAPTER_PROVIDING,
+    SourceIntents.SETTINGS_FORM_PROVIDING,
+    SourceIntents.CLOUDFLARE_BYPASS_PROVIDING,
+  ],
+  badges: [ContentFormatBadge.Doujinshi, ContentFormatBadge.Comics, ContentSourceBadge.Aggregator],
+  developers: [
+    {
+      name: "vikas5914",
+      github: "https://github.com/vikas5914",
+    },
+  ],
+} satisfies ExtensionInfo;
