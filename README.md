@@ -6,6 +6,7 @@ Custom extensions for [Paperback](https://paperback.moe) 0.9.
 
 - [IMHentai](https://imhentai.xxx) (18+): adult manga, doujinshi, and comics in several languages. Galleries with tags that sexualize children, such as "lolicon" and "shotacon", are hidden by default. You can allow them in the extension settings.
 - [Kiryuu](https://v8.kiryuu.to): manga, manhwa, manhua, and some novels in Indonesian.
+- [We Tried TLs](https://wetriedtls.com): translated web novels and comics in English and Vietnamese.
 - [WTR-LAB](https://wtr-lab.com): AI-translated web novels in English. Guests can read the first 10 chapters of a novel. For the other chapters, sign in with a free account in the extension settings.
 
 ## Installation
