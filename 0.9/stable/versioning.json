@@ -1,5 +1,5 @@
 {
-  "buildTime": "2026-12-29T00:07:51.100Z",
+  "buildTime": "2027-01-01T23:04:36.556Z",
   "builtWith": {
     "toolchain": "1.0.0-alpha.95",
     "types": "1.0.0-alpha.95"
@@ -125,6 +125,50 @@
         }
       ],
       "id": "WTRLab"
+    },
+    {
+      "name": "We Tried TLs",
+      "description": "Read translated web novels and comics from We Tried TLs.",
+      "version": "1.0.0-alpha.1",
+      "icon": "icon.png",
+      "language": "multi",
+      "contentRating": "MATURE",
+      "capabilities": [
+        32,
+        4,
+        64,
+        1,
+        16
+      ],
+      "badges": [
+        {
+          "label": "Web Novel",
+          "textColor": "#FFFFFF",
+          "backgroundColor": "#9333ea"
+        },
+        {
+          "label": "Webtoon",
+          "textColor": "#FFFFFF",
+          "backgroundColor": "#5b21b6"
+        },
+        {
+          "label": "Scanlator",
+          "textColor": "#FFFFFF",
+          "backgroundColor": "#1e3a8a"
+        },
+        {
+          "label": "Good Translations",
+          "textColor": "#000000",
+          "backgroundColor": "#fbbf24"
+        }
+      ],
+      "developers": [
+        {
+          "name": "vikas5914",
+          "github": "https://github.com/vikas5914"
+        }
+      ],
+      "id": "WeTriedTLs"
     }
   ]
 }
